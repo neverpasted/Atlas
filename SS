@@ -1,7 +1,7 @@
 -- discord.gg/syncrypt
 
 _G.unlocktween = true
-_G.title = "zelensky.hax"
+_G.title = "BuoyantAtlas"
 
 if _G.loading then
 	return
